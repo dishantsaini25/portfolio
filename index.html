@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dishant Saini – Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- links -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">DS</span>
+        <span class="logo-text">Dishant Saini</span>
+      </a>
+      <!-- Nav bar -->
+      <nav class="nav" id="navMenu">
+        <a href="#about" class="nav-link">About me</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#stack" class="nav-link">Stack</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <!-- Dark and Light Mode  -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <!-- Toggle (Download CV + Social links) -->
+      <div class="profile-menu">
+        <button class="profile-toggle" type="button" aria-haspopup="true" aria-expanded="false">
+          <span><i class="fa-solid fa-bars"></i></span>
+        </button>
+        <div class="profile-dropdown" aria-label="More actions">
+          <a href="img/resume.png" download="Dishant-Saini-CV" class="btn btn-primary profile-download">
+            <i class="fa-solid fa-download"></i>
+            <span>Download CV</span>
+          </a>
+          <div class="profile-socials">
+            <a href="https://github.com/your-github-username" target="_blank" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.instagram.com/your-instagram-username" target="_blank" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="mailto:sainidishu2002@gmail.com" aria-label="Email">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+            <a href="https://twitter.com/your-twitter-username" target="_blank" aria-label="Twitter">
+              <i class="fa-brands fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- Life Motive -->
+  <div class="logo-modal" id="logoModal">
+    <div class="logo-modal-inner">
+      <button class="logo-modal-close" type="button" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <p class="logo-modal-title">Personal motto</p>
+      <p class="logo-modal-text">
+       “Simple se start, strong tak finish — aim Google first, Oracle next.”
+      </p>
+    </div>
+  </div>
+  <!-- Home-->
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hi, I’m <span>Dishant Saini</span></p>
+          <h1>I’m a <span class="highlight">Front‑end & JavaScript developer</span></h1>
+          <p class="hero-sub">
+            I love building fast, responsive web experiences using JavaScript, clean UI and simple UX.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+            <a href="#portfolio" class="btn btn-ghost">View My Work</a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-number">10+</span>
+              <span class="meta-label">Projects completed</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-number">5+</span>
+              <span class="meta-label">APIs integrated</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <div class="hero-shape hero-shape-back"></div>
+          <div class="hero-shape hero-shape-front"></div>
+          <figure class="hero-photo">
+            <img src="img/profile.jpg" alt="Portrait of Dishant Saini" />
+          </figure>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div class="section-header">
+          <p class="section-eyebrow">// About me</p>
+          <h2 class="section-title">Who I am</h2>
+        </div>
+        <div class="section-body">
+          <p>
+            I'm Dishant Saini, a front-end developer from Jaipur. I enjoy turning ideas into clean,
+            responsive websites using HTML, CSS and JavaScript.
+          </p>
+          <p>
+            I started my career in 2020 at B B Professional, a company that sells Apple products, where
+            I first worked on data management and later moved into a marketing role visiting major IT
+            companies in Jaipur like Decurtis, Konstant, Metacube and Dotsquares. Talking to clients
+            and tech teams there sparked my interest in web development and pushed me towards JavaScript
+            and front-end work.
+          </p>
+          <p>
+            I've built projects like a movie search app, weather app, recipe finder and translation tool
+            using public APIs. Right now I'm focusing on improving my JavaScript skills and learning React.
+          </p>
+        </div>
+      </div>
+<!--  EXPERIENCE  -->
+      <div class="container experience-grid">
+        <div class="experience-card">
+          <h3>Experience</h3>
+          <ul class="timeline">
+            <li class="timeline-item">
+              <h4>Marketing & client relations – B B Professional</h4>
+              <p>
+                Managed data for Apple product sales, then handled B2B marketing and client visits to IT
+                companies in Jaipur such as Decurtis, Konstant, Metacube and Dotsquares, building long‑term
+                contacts.
+              </p>
+              <span class="timeline-meta">2020 – 2024</span>
+            </li>
+            <li class="timeline-item">
+              <h4>Front‑end Projects</h4>
+              <p>Built movie, weather, recipe and translation apps using external APIs.</p>
+              <span class="timeline-meta">2024 – 2025</span>
+            </li>
+            <li class="timeline-item">
+              <h4>Hackathon Portfolio</h4>
+              <p>Created a responsive HTML/CSS portfolio website and secured 1st position.</p>
+              <span class="timeline-meta">2024</span>
+            </li>
+          </ul>
+        </div>
+<!-- right card -->
+        <div class="persona-card">
+          <h3>Persona & goals</h3>
+          <p class="persona-quote">
+            “I like designs that look simple from outside but have strong logic inside.”
+          </p>
+          <div class="persona-grid">
+            <div>
+              <p><strong>Role:</strong> Front‑end / JS developer</p>
+              <p><strong>Location:</strong> Jaipur, Rajasthan</p>
+              <p><strong>Goal:</strong> Build real products and get into a good dev role or internship.</p>
+            </div>
+            <div>
+              <p><strong>Motivation:</strong> Learning by building projects, events and hackathons.</p>
+              <p><strong>Strengths:</strong> Clean code, API integration, responsive layouts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">// Portfolio</p>
+          <h2 class="section-title">Look at my portfolio</h2>
+        </div>
+        <!-- Summary cards -->
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <h3>Web design & UI</h3>
+            <p>
+              Custom responsive layouts with strong typography and clear visual hierarchy.
+            </p>
+            <ul class="portfolio-points">
+              <li>Landing pages for small businesses</li>
+              <li>Multi-section portfolio layouts</li>
+              <li>Mobile-first responsive approach</li>
+            </ul>
+          </article>
+          <article class="portfolio-card">
+            <h3>HTML/CSS development</h3>
+            <p>
+              Pixel-perfect implementations from simple wireframes or Figma references.
+            </p>
+            <ul class="portfolio-points">
+              <li>Semantic markup and clean structure</li>
+              <li>Flexbox & Grid based layouts</li>
+              <li>Cross-browser friendly styling</li>
+            </ul>
+          </article>
+          <article class="portfolio-card">
+            <h3>JavaScript projects</h3>
+            <p>
+              Interactive UI with clean JS logic and reusable functions.
+            </p>
+            <ul class="portfolio-points">
+              <li>Movie & recipe search using APIs</li>
+              <li>Weather and translation tools</li>
+              <li>Theme toggle, FAQ, sliders, form validation</li>
+            </ul>
+          </article>
+        </div>
+        <!-- Projects slider -->
+        <div class="section-header" style="margin-top:32px;">
+          <p class="section-eyebrow">// Projects</p>
+          <h2 class="section-title">Some of my work</h2>
+        </div>
+        <div class="project-slider">
+          <button class="project-arrow project-arrow-left" type="button" aria-label="Previous projects">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <div class="projects-track" id="projectsTrack">
+            <!-- Java me code krna hai-->
+          </div>
+          <button class="project-arrow project-arrow-right" type="button" aria-label="Next projects">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+        <!-- Project lightbox -->
+<div class="project-lightbox" id="projectLightbox">
+  <div class="project-lightbox-backdrop"></div>
+  <div class="project-lightbox-content">
+    <button class="project-lightbox-close" type="button" aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="project-lightbox-body">
+      <img id="projectLightboxImg" src="" alt="Project screenshot" />
+            <div class="project-lightbox-info">
+        <h3 id="projectLightboxTitle"></h3>
+        <p id="projectLightboxTech" class="lightbox-tech"></p>
+        <p id="projectLightboxDesc" class="lightbox-desc"></p>
+        <a id="projectLightboxLink"
+           href="#"
+           class="project-btn"
+           target="_blank"
+           rel="noopener noreferrer">
+          Live Demo
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+    </section>
+    <!-- STACK (COURSES)  -->
+    <section id="stack" class="section">
+      <div class="container two-col">
+        <div class="section-header">
+          <p class="section-eyebrow">// Stack</p>
+          <h2 class="section-title">Tech stack & tools</h2>
+        </div>
+        <div class="section-body">
+          <div class="stack-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive Design</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Git & GitHub</span>
+            <span class="tag">React (learning)</span>
+          </div>
+        </div>
+      </div>
+      <!-- Certificates slider -->
+      <div class="container" style="margin-top: 28px;">
+        <div class="section-header" style="text-align:center;">
+          <p class="section-eyebrow">// Certificates</p>
+          <h2 class="section-title">Some of my certificates</h2>
+        </div>
+        <div class="cert-slider">
+          <button class="cert-arrow cert-arrow-left" type="button" aria-label="Previous certificate">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <div class="cert-track" id="certTrack">
+            <figure class="cert-card">
+              <img src="img/it.png"  />
+              <figcaption>IT Essentials</figcaption>
+            </figure>
+            <figure class="cert-card">
+              <img src="img/scsu.png" />
+              <figcaption>Star Cyber Secure User - R11</figcaption>
+            </figure>
+            <figure class="cert-card">
+              <img src="img/eth.png"  />
+              <figcaption>Ethical Hacking External - R11</figcaption>
+            </figure>
+               <figure class="cert-card">
+              <img src="img/certi.jpeg"  />
+              <figcaption>Hackathon Certificate</figcaption>
+            </figure>
+          </div>
+          <button class="cert-arrow cert-arrow-right" type="button" aria-label="Next certificate">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+<!-- course details -->
+      <div class="container courses-grid">
+        <article class="course-card">
+          <h3>Security & IT courses</h3>
+          <ul>
+            <li>Star Cyber Secure User – R11</li>
+            <li>IT Essentials</li>
+            <li>Ethical Hacking External – R11</li>
+          </ul>
+        </article>
+        <!-- course through coaching learning -->
+        <article class="course-card">
+          <h3>Web & programming journey</h3>
+          <ul>
+            <li>Learning front-end (HTML, CSS, JavaScript) through coaching and self-study</li>
+            <li>Practice projects: movie, weather, recipe, translation apps</li>
+            <li>Currently exploring React and modern JS patterns</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+    <!-- REVIEWS -->
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">// Reviews</p>
+          <h2 class="section-title">What people say</h2>
+        </div>
+        <div class="reviews-wrapper">
+          <button class="review-arrow review-arrow-left" id="reviewsPrev" aria-label="Previous review">‹</button>
+          <div class="reviews-track" id="reviewsTrack"></div>
+          <button class="review-arrow review-arrow-right" id="reviewsNext" aria-label="Next review">›</button>
+        </div>
+        <div class="review-dots" id="reviewDots"></div>
+      </div>
+    </section>
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container two-col">
+        <div class="section-header">
+          <p class="section-eyebrow">// Education</p>
+          <h2 class="section-title">My education</h2>
+        </div>
+        <div class="section-body">
+          <div class="education-list">
+            <div class="edu-item">
+              <h3>Kendriya Vidyalaya No. 4, Jaipur</h3>
+              <p>CBSE · Class 10th (2017) and Class 12th (2019).</p>
+            </div>
+            <div class="edu-item">
+              <h3>B.A., University of Rajasthan</h3>
+              <p>Completed graduation (2022) with growing interest in web development and JavaScript.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">// Skills</p>
+          <h2 class="section-title">Tech & soft skills</h2>
+        </div>
+        <div class="skills-layout">
+          <!--  percentage bars -->
+          <div class="skills-block">
+            <h3 class="skills-subtitle">Technical skills</h3>
+            <div class="skill-bars">
+              <div class="skill">
+                <div class="skill-label">
+                  <span>HTML & CSS</span><span>95%</span>
+                </div>
+                <div class="bar"><div class="bar-fill" data-percent="95"></div></div>
+              </div>
+              <div class="skill">
+                <div class="skill-label">
+                  <!-- java se 90% krna hai -->
+                  <span>JavaScript</span><span id="jsPercentLabel">70%</span>
+                </div>
+                <div class="bar">
+                  <div class="bar-fill" id="jsBar" data-percent="70"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill-label">
+                  <span>Responsive Design</span><span>90%</span>
+                </div>
+                <div class="bar"><div class="bar-fill" data-percent="90"></div></div>
+              </div>
+              <div class="skill">
+                <div class="skill-label">
+                  <span>React (learning)</span><span>20%</span>
+                </div>
+                <div class="bar"><div class="bar-fill" data-percent="20"></div></div>
+              </div>
+            </div>
+          </div>
+          <!-- soft skills cards -->
+          <div class="pro-skills-grid">
+            <article class="pro-skill-card">
+              <h3>Communication</h3>
+              <p>Clear verbal and written communication, active listening and sharing progress regularly.</p>
+            </article>
+
+            <article class="pro-skill-card">
+              <h3>Teamwork & Collaboration</h3>
+              <p>Comfortable working in small teams, taking feedback and helping others when stuck.</p>
+            </article>
+
+            <article class="pro-skill-card">
+              <h3>Problem‑solving</h3>
+              <p>Breaks problems into small steps, searches for solutions and tests different approaches.</p>
+            </article>
+
+            <article class="pro-skill-card">
+              <h3>Adaptability & Learning</h3>
+              <p>Started with basic <code>var</code> JavaScript and now writes modern code with <code>const</code>, <code>let</code> and arrow functions.</p>
+            </article>
+
+            <article class="pro-skill-card">
+              <h3>Time management</h3>
+              <p>Plans tasks around deadlines, focuses on finishing working features before adding extras.</p>
+            </article>
+
+            <article class="pro-skill-card">
+              <h3>Attention to detail</h3>
+              <p>Keeps UI consistent, checks responsiveness and fixes small issues before calling work “done”.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  <!-- FAQ -->
+  <!-- java se add krna hai -->
+<section id="faq" class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">// FAQ</p>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <p class="faq-subtitle">
+        A few quick answers about how I work with HTML, CSS, JavaScript and projects.
+      </p>
+    </div>
+
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-eyebrow">// Contact</p>
+          <h2 class="section-title">Get in touch with me</h2>
+          <p>
+            Want to collaborate on a project or have an idea in mind?
+            Send a message and let's build something great together.
+          </p>
+
+          <ul class="contact-list">
+            <li><strong>Email:</strong> sainidishu2002@gmail.com</li>
+            <li><strong>Phone:</strong> +91 6375933108</li>
+          </ul>
+
+          <div class="social-links">
+            <a href="#" aria-label="Telegram"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-regular fa-envelope"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" />
+            <p class="field-error" data-error-for="name"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" />
+            <p class="field-error" data-error-for="email"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+            <p class="field-error" data-error-for="message"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-success" id="formSuccess"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- CERTIFICATE MODAL-->
+  <div class="cert-lightbox" id="certLightbox">
+    <div class="cert-lightbox-inner">
+      <button class="cert-lightbox-close" type="button" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img src="" alt="Certificate preview" id="certLightboxImg" />
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="footerYear"></span> Dishant Saini. All rights reserved.</p>
+      <p class="footer-datetime">
+        <span id="footerDate"></span>
+        <span class="dot-separator">•</span>
+        <span id="footerTime"></span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
